@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Santiago Alban | Portafolio Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0d47a1, #1976d2);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        nav {
+            background-color: #0d47a1;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        h2 {
+            color: #0d47a1;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #0d47a1;
+            display: inline-block;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .project a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #1976d2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: #1976d2;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Santiago Alban</h1>
+    <p>| HTML & CSS</p>
+</header>
+
+<nav>
+    <a href="#about">Sobre mí</a>
+    <a href="#skills">Habilidades</a>
+    <a href="#projects">Proyectos</a>
+    <a href="#contact">Contacto</a>
+</nav>
+
+<section id="about" class="about">
+    <h2>Sobre mí</h2>
+    <p>
+        Soy estudiante universitario con conocimientos en <strong>HTML y CSS</strong>.
+        Me faltan 3 semestres para culminar mi carrera. Me interesa el desarrollo web,
+        el diseño responsive y crear páginas funcionales y bien estructuradas.
+        Busco mi primera oportunidad laboral, prácticas o proyectos freelance.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Habilidades</h2>
+    <div class="skills">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">Diseño Responsive</div>
+        <div class="skill">Flexbox</div>
+        <div class="skill">CSS Grid</div>
+        <div class="skill">Visual Studio Code</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Proyectos</h2>
+    <div class="projects">
+
+        <div class="project">
+            <h3>Página de Venta de Tomates</h3>
+            <p>Landing page creada con HTML y CSS, diseño responsive.</p>
+            <a href="tomate.html" target="_blank">Ver proyecto</a>
+        </div>
+
+        <div class="project">
+            <h3>Página Empresarial</h3>
+            <p>Sitio web informativo para empresa ficticia.</p>
+            <a href="farmacia.html">Ver proyecto</a>
+        </div>
+
+        <div class="project">
+            <h3>STOCK DINAMICO</h3>
+            <p>CV digital con estructura clara.</p>
+            <a href="stock dinamico.html">Ver proyecto</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contacto</h2>
+    <p>¿Deseas trabajar conmigo?</p>
+    <a href="sralban9@gmail.com">Escríbeme</a>
+</section>
+
+<footer>
+    <p>© 2025 Santiago Alban | Portafolio Web</p>
+</footer>
+
+</body>
+</html>
